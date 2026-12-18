@@ -1,0 +1,6 @@
+{
+  "name": "The Spice Garden",
+  "description": "Contemporary fine-dining Indian restaurant celebrating open-fire tandoor craft, heirloom regional curries, and single-origin whole spices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --color-forest-950: #0C1A13;
+  --color-forest-900: #13261C;
+  --color-forest-800: #1B3629;
+  --color-forest-700: #254837;
+
+  --color-cream-50: #FAF6ED;
+  --color-cream-100: #F4EDE0;
+  --color-cream-200: #E7DCC7;
+  --color-cream-300: #D6C5A7;
+
+  --color-gold-400: #D9B45F;
+  --color-gold-500: #C59B43;
+  --color-gold-600: #9E7625;
+  --color-gold-700: #7D5B18;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@keyframes subtleFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: subtleFadeUp 650ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-fade-up-delay-1 {
+  animation: subtleFadeUp 650ms cubic-bezier(0.16, 1, 0.3, 1) 100ms both;
+}
+
+.animate-fade-up-delay-2 {
+  animation: subtleFadeUp 650ms cubic-bezier(0.16, 1, 0.3, 1) 200ms both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-fade-up,
+  .animate-fade-up-delay-1,
+  .animate-fade-up-delay-2 {
+    animation: none;
+  }
+}
